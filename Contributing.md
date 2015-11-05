@@ -19,4 +19,4 @@ Use the same coding style as the rest of the code base.
 
 All pull requests should be made to the `develop` branch.
 
-Don't forget to add your details to the list of [AUTHORS.md](https://github.com/neocotic/moan/blob/master/AUTHORS.md) if you want your contribution to be recognized by others.
+Don't forget to add your details to the list of [authors](https://github.com/neocotic/moan/blob/master/AUTHORS.md) if you want your contribution to be recognized by others.
